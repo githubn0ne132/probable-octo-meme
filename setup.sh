@@ -46,6 +46,10 @@ fi
 
 echo -e "${GREEN}✓ Dependencies installed${NC}"
 
+echo "Rebuilding better-sqlite3..."
+npm rebuild better-sqlite3
+echo -e "${GREEN}✓ better-sqlite3 rebuilt${NC}"
+
 echo "Syncing database..."
 if [ "$PKG_MANAGER" = "pnpm" ]; then
     npx drizzle-kit push
