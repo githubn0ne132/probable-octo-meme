@@ -1,0 +1,13 @@
+
+> finance-dashboard@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1088ms
+ GET / 200 in 656ms (compile: 356ms, render: 300ms)
+ GET /api/stats 200 in 482ms (compile: 462ms, render: 20ms)
+ GET /budget 200 in 803ms (compile: 684ms, render: 119ms)
