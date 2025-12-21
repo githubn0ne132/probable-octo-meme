@@ -40,6 +40,10 @@ if %errorlevel% equ 0 (
 
 echo Dependencies installed.
 
+echo Rebuilding better-sqlite3...
+call npm rebuild better-sqlite3
+echo better-sqlite3 rebuilt.
+
 echo Syncing database...
 call npx drizzle-kit push
 echo Database synced.
