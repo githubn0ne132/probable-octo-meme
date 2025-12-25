@@ -1,0 +1,50 @@
+[0;32mStarting Zero-Ops Onboarding...[0m
+[0;32m✓ Node.js version check passed (22.21.1)[0m
+Installing dependencies...
+Lockfile is up to date, resolution step is skipped
+Already up to date
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: better-sqlite3.                                     │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 1.2s using pnpm v10.20.0
+[0;32m✓ Dependencies installed[0m
+Rebuilding better-sqlite3...
+rebuilt dependencies successfully
+[0;32m✓ better-sqlite3 rebuilt[0m
+Syncing database...
+No config path provided, using default 'drizzle.config.ts'
+Reading config file '/app/drizzle.config.ts'
+[⣷] Pulling schema from database...
+[2K[1G[✓] Pulling schema from database...
+
+[i] No changes detected
+[0;32m✓ Database synced[0m
+[0;32mAll set! Starting development server...[0m
+
+> temp-app@0.1.0 dev /app
+> next dev --webpack
+
+▲ Next.js 16.1.0 (webpack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+- Environments: .env
+
+✓ Starting...
+> [PWA] PWA support is disabled
+> [PWA] PWA support is disabled
+✓ Ready in 2.7s
+○ Compiling / ...
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+ GET / 200 in 5.5s (compile: 4.4s, render: 1133ms)
+ ELIFECYCLE  Command failed.
+Terminated
+[?25h

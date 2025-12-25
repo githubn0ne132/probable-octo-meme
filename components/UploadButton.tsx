@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { processFile } from "@/lib/ingest";
 import { Button } from "@/components/ui/button";
 import { Upload, Loader2 } from "lucide-react";
@@ -9,6 +9,7 @@ import { useRouter } from "next/navigation";
 export function UploadButton() {
   const [isUploading, setIsUploading] = useState(false);
   const router = useRouter();
+  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     if (!e.target.files || e.target.files.length === 0) return;
@@ -30,23 +31,34 @@ export function UploadButton() {
     }
   };
 
+  const handleButtonClick = () => {
+    fileInputRef.current?.click();
+  };
+
   return (
     <div className="relative">
-      <Button disabled={isUploading} className="relative cursor-pointer">
+      <Button
+        disabled={isUploading}
+        onClick={handleButtonClick}
+        className="cursor-pointer"
+      >
         {isUploading ? (
           <Loader2 className="mr-2 h-4 w-4 animate-spin" />
         ) : (
           <Upload className="mr-2 h-4 w-4" />
         )}
         Import CSV
-        <input
-          type="file"
-          accept=".csv"
-          className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
-          onChange={handleUpload}
-          disabled={isUploading}
-        />
       </Button>
+      <input
+        type="file"
+        ref={fileInputRef}
+        accept=".csv"
+        className="hidden"
+        onChange={handleUpload}
+        disabled={isUploading}
+        tabIndex={-1}
+        aria-hidden="true"
+      />
     </div>
   );
 }
