@@ -66,7 +66,7 @@ export async function processFile(formData: FormData) {
   }
 
   const newTransactions: NewTransaction[] = [];
-  let skipped = 0;
+  const skipped = 0;
 
   for (let i = 1; i < lines.length; i++) {
     const line = lines[i];
