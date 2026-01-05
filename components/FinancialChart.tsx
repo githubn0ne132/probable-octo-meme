@@ -11,7 +11,13 @@ import {
 } from "recharts";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
-export function FinancialChart({ data }: { data: any[] }) {
+interface ChartData {
+  date: string;
+  income: number;
+  expense: number;
+}
+
+export function FinancialChart({ data }: { data: ChartData[] }) {
   // Data should be sorted by date
   // We expect data to have { date: string, income: number, expense: number }
 
